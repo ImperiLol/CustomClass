@@ -1,10 +1,25 @@
+public class RollForAdvantage{
+   private int dice;
+   private int roll; 
+   
+   public RollForAdvantage(){
+      dice = 6;
+      roll = (int) (Math.random() * dice) + 1;
+   }
+   
+   public RollForAdvantage(int dice, int roll){
+      this.dice = dice;
+      this.roll = roll;
+
+
 public class CharacterSheet { 
    private String name;
    private String charClass;
    private String race;
    private double intelligence;
    private int movement; 
-   private boolean poisonImmunity; 
+   private boolean poisonImmunity;
+   private RollForAdvanage whichDice;
    
    public CharacterSheet(){
       name = "Carolus";
@@ -12,7 +27,8 @@ public class CharacterSheet {
       race = "Half Elf";
       intelligence = 19.5;
       movement = 35;
-      poisonImmunity = false; 
+      poisonImmunity = false;
+      whichDice = 6;  
     }
     
     public CharacterSheet(String name, String charClass, String race, double intelligence, int movement, boolean poisonImmunity) {
@@ -33,6 +49,7 @@ public class CharacterSheet {
         System.out.println("Intelligence: " + intelligence);
         System.out.println("Movement: " + movement);
         System.out.println("Poison Immunity: " + poisonImmunity);
+        System.out.println(" "); 
     }
 
 
